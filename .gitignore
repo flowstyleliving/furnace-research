@@ -54,3 +54,25 @@ exploratory/*/codex_*.log
 exploratory/*/CODEX_*.md
 exploratory/*/DEEPSEEK_*.md
 exploratory/*/scratchpad_archive/
+
+# Private program and grant applications (forms, CVs, references) stay local.
+/program-applications/
+
+# Methodology lessons file stays local (MK, 2026-12-08). Already tracked: ignore takes effect only once untracked.
+/LESSONS.md
+
+# Foresight grant drafts, forms and audits stay local (MK, 2026-12-08).
+/.foresight-*.md
+
+# All dot-prefixed entries at the repo root stay local (MK, 2026-12-08); .gitignore itself stays versioned.
+/.*
+!/.gitignore
+
+# Licensed benchmark text (MK, 2026-12-08): kept local, not redistributed.
+/exploratory/router-detector-2026-10-11/
+/exploratory/freeform-smoke-2026-10-11/
+/exploratory/jev-2026-09-21/
+# Large binary run data (55-60 MB .npz files).
+/exploratory/model-groups-pilot-2026-10-11/
+# Copyrighted third-party diagram.
+/BlueDot Technical AI Safety/Unit 2 - Training safer models/attachments/AWS RLHF 3-step diagram.jpg
